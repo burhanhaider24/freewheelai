@@ -1,0 +1,6 @@
+{
+  "name": "FreeWheels",
+  "description": "Premium car service booking and maintenance assistant for Islamabad.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
